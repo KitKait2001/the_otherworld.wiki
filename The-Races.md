@@ -25,3 +25,40 @@ _Special Abilities:_ Able to summon an effect cloud of instant health, at the co
 Must be at least level 10 to trigger this ability.
 
 _Type:_ Magical
+
+![Fairie Description](https://i.imgur.com/McufRft.png)
+
+_**Fairie Race:**_
+_A magical race and the core of the Otherworld, the Fairies are wise with many tales that they'd rather not disclose to the unworthy._
+The Fairies are native to _Enchantia_, and live within treetop villages connected by boardwalks. They trade with all races.
+
+_Attributes:_ Immune to magic, takes extra Wither damage.
+
+_Special Abilities:_ Can give themselves potion effects when in danger: (Fire Immunity when on fire, Water Breathing when underwater, Slow Falling when falling.) Costs an experience level. Must be at least level 5 to trigger this ability.
+Cast spells on entities by punching them.
+
+_Type:_ Magical
+
+![Emberian Description](https://i.imgur.com/SkRy0Wa.png)
+
+_**Emberian Race:**_
+_A prideful race made of ash and fire. Their hair glows and their skin is burning to the touch. They are at home in the heat, and grow powerful in flames._
+The Emberian race is native to _Emberia_, and live within cities made of basalt and magma. They trade with any Otheran excluding Iceians.
+
+_Attributes:_ Immune to any type of fire damage, and takes extra freeze damage. Strong when burning.
+
+_Special Abilities:_ Sets entities on fire by punching them.
+
+_Type:_ Elemental
+
+![Iceian Description](https://i.imgur.com/zuJolJz.png)
+
+_**Iceian Race:**_
+_A stubborn, strong race that is made up of ice. They are comfortable in freezing temperatures, and draw their strength in the artic._
+The Iceians are native to _Glaceia_, and live within settlements with streets made of ice. They trade with any Otheran excluding Emberians.
+
+_Attributes:_ Immune to freeze damage, takes extra fire damage. Strong when fully frozen.
+
+_Special Abilities:_ Freezes entities by punching them.
+
+_Type:_ Elemental
