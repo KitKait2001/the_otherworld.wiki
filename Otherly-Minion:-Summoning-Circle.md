@@ -17,14 +17,23 @@ Glowstone: 4
 _**Summoning Items:**_
 
 Diamond
+
 Gold Ingot
+
 Emerald
+
 Golden Apple
+
 Enchanted Golden Apple
+
 Totem of Undying
+
 _Opal_
+
 _Sapphire_
+
 _Topaz_
+
 _Rosegold Ingot_
 
 _**Step 1:**_
