@@ -3,6 +3,7 @@
 _**Dimension:**_
 
 _**The Otherly Minion:**_
+[Summoning Circle](https://github.com/KitKait2001/the_otherworld/wiki/Otherly-Minion:-Summoning-Circle)
 
 _**[Races](https://github.com/KitKait2001/the_otherworld/wiki/The-Races)**_
 
