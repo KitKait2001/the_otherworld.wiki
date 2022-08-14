@@ -4,7 +4,7 @@ _**Dimension:**_
 
 _**The Otherly Minion:**_
 
-_**Races:**_
+_**[Races](https://github.com/KitKait2001/the_otherworld/wiki/The-Races)**_
 
 _**Biomes:**_
 
