@@ -36,6 +36,7 @@ _Topaz_
 
 _Rosegold Ingot_
 
+
 _**Step 1:**_
 
 ![Summoning Circle: Step 1](https://i.imgur.com/ztxu0WA.png)
