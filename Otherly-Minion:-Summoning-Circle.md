@@ -37,19 +37,19 @@ _Topaz_
 _Rosegold Ingot_
 
 
-_**Step 1:**_
+**Step 1:**
 
 ![Summoning Circle: Step 1](https://i.imgur.com/ztxu0WA.png)
 
 Place down a Gold Block, surround it by four Block of Quarts, Then surround the Quarts by 8 blocks of Crying Obsidian.
 
-_**Step 2:**_
+**Step 2:**
 
 ![Summoning Circle: Step 2](https://i.imgur.com/FOnZPop.png)
 
 Place down the Respawn Anchor on top of the Gold Block, and use the Glowstone to fully charge it.
 
-_**Step 3:**_
+**Step 3:**
 
 ![Summoning Circle: Step 3](https://i.imgur.com/4g37C4a.png)
 
