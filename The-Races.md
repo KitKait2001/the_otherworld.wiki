@@ -7,7 +7,7 @@ _A tough, horned barbarian race that has no tolerance to any stranger who wander
 The Oni are native to the _Deepwoods_, and live within campsites. They will only trade with humans, or other Onis.
 They are hostile to other races in the Otherworld, and the _Oni Brutes_ will attack other races on sight.
 
-_**Attributes:**_ +8 natural armor points, +4 natural attack damage. Resistant to attacks
+_**Attributes:**_ +8 natural armor points, +4 natural attack damage. Resistant to attacks.
 
 _**Special Abilities:**_ None
 
