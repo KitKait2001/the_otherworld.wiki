@@ -1,6 +1,7 @@
 **Welcome to the The Otherworld's wiki!**
 
 _**Dimension:**_
+_[Portal](https://github.com/KitKait2001/the_otherworld/wiki/Portal)_
 
 _**The Otherly Minion:**_ 
 _[Summoning Circle](https://github.com/KitKait2001/the_otherworld/wiki/Otherly-Minion:-Summoning-Circle)_
