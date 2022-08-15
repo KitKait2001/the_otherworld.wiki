@@ -4,37 +4,37 @@ You will need all the Required Blocks, and only one of the Summoning Items liste
 
 _**Required Blocks:**_
 
-Crying Obsidian: 8
+* Crying Obsidian: 8
 
-Gold Block
+* Gold Block
 
-Block Of Quartz: 4
+* Block Of Quartz: 4
 
-Respawn Anchor
+* Respawn Anchor
 
-Glowstone: 4
+* Glowstone: 4
 
 _**Summoning Items:**_
 
-Diamond
+* Diamond
 
-Gold Ingot
+* Gold Ingot
 
-Emerald
+* Emerald
 
-Golden Apple
+* Golden Apple
 
-Enchanted Golden Apple
+* Enchanted Golden Apple
 
-Totem of Undying
+* Totem of Undying
 
-_Opal_
+* _Opal_
 
-_Sapphire_
+* _Sapphire_
 
-_Topaz_
+* _Topaz_
 
-_Rosegold Ingot_
+* _Rosegold Ingot_
 
 
 **Step 1:**
