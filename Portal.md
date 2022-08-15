@@ -1,4 +1,3 @@
-## **The Otherworld Portal**
 
 _**Step 1:**_
 
