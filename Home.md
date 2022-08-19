@@ -13,7 +13,7 @@ _**Dimension:**_
 
 _**[The Otherly Minion:](https://github.com/KitKait2001/the_otherworld/wiki/The-Otherly-Minion)**_
 
-* _[Summoning Circle](https://github.com/KitKait2001/the_otherworld/wiki/Otherly-Minion:-Summoning-Circle)_
+* _[Summoning Circle](https://github.com/KitKait2001/the_otherworld/wiki/The-Otherly-Minion:-Summoning-Circle)_
 
 _**Towns and Citizens:**_
 
