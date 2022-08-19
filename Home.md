@@ -11,7 +11,7 @@ _**Dimension:**_
 
 * _[The Five Races](https://github.com/KitKait2001/the_otherworld/wiki/The-Races)_
 
-_**The Otherly Minion:**_ 
+_**[The Otherly Minion:](https://github.com/KitKait2001/the_otherworld/wiki/The-Otherly-Minion)**_
 
 * _[Summoning Circle](https://github.com/KitKait2001/the_otherworld/wiki/Otherly-Minion:-Summoning-Circle)_
 
