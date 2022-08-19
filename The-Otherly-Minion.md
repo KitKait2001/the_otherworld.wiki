@@ -2,7 +2,7 @@
 
 ### _**The Otherly Minions are a new boss added by the mod, and the key to hop between worlds.**_
 
-They can only be [summoned](https://github.com/KitKait2001/the_otherworld/wiki/Otherly-Minion:-Summoning-Circle) by a Player, and if defeated, the Player
+They can only be _[summoned](https://github.com/KitKait2001/the_otherworld/wiki/The-Otherly-Minion:-Summoning-Circle)_ by a Player, and if defeated, the Player
 is deemed worthy enough to travel between the two dimensions, and will drop the _Totem of The Otherworld_.
 
 _**Attacks:**_
