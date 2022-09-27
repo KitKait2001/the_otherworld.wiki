@@ -1,5 +1,5 @@
-[[https://github.com/KitKait2001/the_otherworld/wiki|Home]]
+[[https://github.com/KitKait2001/the_otherworld/wiki][Home]]
 [[https://github.com/KitKait2001/the_otherworld/wiki/Getting-Started|Getting Started]]
 + [[https://github.com/KitKait2001/the_otherworld/wiki/The-Otherly-Minion|The Otherly Minion]]
--+- "Summoning Circle":https://github.com/KitKait2001/the_otherworld/wiki/The-Otherly-Minion:-Summoning-Circle
++-+ "Summoning Circle":https://github.com/KitKait2001/the_otherworld/wiki/The-Otherly-Minion:-Summoning-Circle
 + "Portal":https://github.com/KitKait2001/the_otherworld/wiki/Portal
