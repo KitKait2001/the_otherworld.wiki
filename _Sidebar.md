@@ -1,0 +1,1 @@
+[Home](https://github.com/KitKait2001/the_otherworld/wiki)
