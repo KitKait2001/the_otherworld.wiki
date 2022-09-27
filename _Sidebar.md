@@ -1,7 +1,5 @@
-[Home](https://github.com/KitKait2001/the_otherworld/wiki)
+_[Home](https://github.com/KitKait2001/the_otherworld/wiki)_
 
-[Getting Started](https://github.com/KitKait2001/the_otherworld/wiki/Getting-Started)
-
-   [The Otherly Minion](https://github.com/KitKait2001/the_otherworld/wiki/The-Otherly-Minion)
-
-   [Portal](https://github.com/KitKait2001/the_otherworld/wiki/Portal)
+_[Getting Started](https://github.com/KitKait2001/the_otherworld/wiki/Getting-Started)_
+   _[The Otherly Minion](https://github.com/KitKait2001/the_otherworld/wiki/The-Otherly-Minion)_
+   _[Portal](https://github.com/KitKait2001/the_otherworld/wiki/Portal)_
